@@ -1,0 +1,116 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory Management</title>
+
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    {% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inventory Management System</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">📦</div>
+            <div>
+                <h2>Inventory</h2>
+                <span>Management</span>
+            </div>
+        </div>
+
+        <div class="menu-title">
+            MAIN MENU
+        </div>
+
+        <a href="{% url 'total_products' %}" class="menu active">
+            <span>🏠</span>
+            Dashboard
+        </a>
+
+        <a href="{% url 'list_products' %}" class="menu">
+            <span>📦</span>
+            Products
+        </a>
+
+        <a href="{% url 'product_add' %}" class="menu">
+            <span>➕</span>
+            Add Product
+        </a>
+
+        <div class="menu-title">
+            SYSTEM
+        </div>
+
+        <a href="#" class="menu">
+            <span>⚙️</span>
+            Settings
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main">
+
+        <!-- Top Navbar -->
+
+        <header class="topbar">
+
+            <div>
+                <h3>Inventory Management</h3>
+                <p>Manage your products easily</p>
+            </div>
+
+            <div class="profile">
+                <div class="profile-icon">
+                    A
+                </div>
+
+                <div>
+                    <strong>Admin</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- Page Content -->
+
+        <section class="content">
+
+            {% block content %}
+            {% endblock %}
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
+</body>
+</html>
